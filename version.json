@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
+  "versionCode": 17,
   "versionName": "1.15",
   "apkUrl": "https://raw.githubusercontent.com/sayemsuvro001/Hexa-Mother/main/Hexa-Mother.apk",
   "note": "",
-  "noticeTitle": "Hi",
-  "noticeText": "Mamoni",
+  "noticeTitle": "",
+  "noticeText": "",
   "noticeId": "124"
 }
